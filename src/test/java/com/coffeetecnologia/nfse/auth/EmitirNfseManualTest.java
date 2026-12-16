@@ -13,7 +13,7 @@ public class EmitirNfseManualTest {
 
     // ← Preencha antes de rodar
     String caminho = "/home/deivide/Downloads/certificado/coffee.pfx";
-    String senha   = "REMOVIDA";
+    String senha   = SenhaCertificadoTeste.ler();
 
     System.out.println("=== Emitindo NFS-e em Produção Restrita ===\n");
 

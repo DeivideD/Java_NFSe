@@ -8,7 +8,7 @@ public class ConsultarParametrosManualTest {
   public static void main(String[] args) {
 
     String caminho = "/home/deivide/Downloads/certificado/coffee.pfx";
-    String senha   = "REMOVIDA";
+    String senha   = SenhaCertificadoTeste.ler();
 
     System.out.println("=== Consultando parâmetros de Fortaleza (2304400) ===\n");
 

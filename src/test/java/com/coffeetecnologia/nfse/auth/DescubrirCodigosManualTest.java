@@ -15,7 +15,7 @@ public class DescubrirCodigosManualTest {
 
   public static void main(String[] args) {
     String caminho = "/home/deivide/Downloads/certificado/coffee.pfx";
-    String senha   = "REMOVIDA";
+    String senha   = SenhaCertificadoTeste.ler();
 
     List<String> codigos = List.of(
         // Grupo 02 — Pesquisa
